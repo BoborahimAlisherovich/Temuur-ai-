@@ -1,0 +1,18 @@
+{
+  "identity": {
+    "language": {
+      "value": "english",
+      "updated": "2026-05-11"
+    }
+  },
+  "preferences": {},
+  "projects": {},
+  "relationships": {},
+  "wishes": {},
+  "notes": {
+    "interaction_constraint": {
+      "value": "Only respond to and execute commands from the primary user. Decline requests from others.",
+      "updated": "2026-05-11"
+    }
+  }
+}
